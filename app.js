@@ -71,7 +71,7 @@ function escapeHTML(text) {
 // MODO DA SEMANA
 // ------------------------------------------
 
-const weeklyChallenge = challenges[0];
+const weeklyChallenge = challenges[6];
 
 function renderWeekly() {
     document.querySelector('#weeklyTitle').textContent =
